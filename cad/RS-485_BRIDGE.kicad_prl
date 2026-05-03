@@ -129,18 +129,6 @@
           "size_x": 2034,
           "size_y": 1160
         }
-      },
-      {
-        "name": "RS-485_BRIDGE.kicad_pcb",
-        "open": false,
-        "window": {
-          "display": 0,
-          "maximized": false,
-          "pos_x": 10,
-          "pos_y": 31,
-          "size_x": 2541,
-          "size_y": 1330
-        }
       }
     ]
   },
